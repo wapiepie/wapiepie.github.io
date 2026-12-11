@@ -169,7 +169,7 @@ footer{padding:32px 0;text-align:center;color:var(--muted);font-size:13px;border
         <a class="btn" href="Resume_Muhammad_Wafiy_Bin_Sidik.pdf" target="_blank" rel="noopener">Download resume</a>
       </div>
       <div class="facts">
-        <div><b>6+</b><span>Projects shipped</span></div>
+        <div><b>8+</b><span>Projects shipped</span></div>
         <div><b>3.42</b><span>CGPA · Dean's List ×2</span></div>
         <div><b>3</b><span>Games released</span></div>
       </div>
@@ -205,6 +205,8 @@ footer{padding:32px 0;text-align:center;color:var(--muted);font-size:13px;border
         <button class="on" data-f="all">All</button>
         <button data-f="game">Games</button>
         <button data-f="web">Web</button>
+        <button data-f="ai">AI</button>
+        <button data-f="ux">UI/UX</button>
         <button data-f="other">Other</button>
       </div>
     </div>
@@ -302,6 +304,36 @@ footer{padding:32px 0;text-align:center;color:var(--muted);font-size:13px;border
           <p>Pipeline: CLAHE and unsharp masking, JET pseudo-colouring, Canny edge segmentation, then GLCM texture features for rule-based fracture classification.</p>
           <ul><li><b>Role:</b> Developer</li><li><b>Tools:</b> Python, OpenCV, NumPy, scikit-image, Tkinter</li><li><b>Year:</b> 2026</li></ul>
           <a class="btn primary" href="https://github.com/wapiepie/xray-image-enhancement" target="_blank" rel="noopener">View code on GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-cat="ai">
+        <div class="shots">
+          <img src="churn-1.webp" alt="Training and validation accuracy rising to about 86% over 4000 epochs" loading="lazy">
+          <img src="churn-2.webp" alt="Confusion matrix on the test set" loading="lazy">
+          <img src="churn-3.webp" alt="Test accuracy for three learning-rate and epoch configurations against the 85% target" loading="lazy">
+        </div>
+        <div>
+          <span class="tag">Artificial Intelligence · Neural Network</span>
+          <h3>Bank Customer Churn Prediction</h3>
+          <p>A feedforward neural network written from scratch in NumPy (no TensorFlow or Keras) that predicts whether a bank customer will leave, trained on 10,000 customer records from Kaggle.</p>
+          <p>We dropped the Complain column to avoid data leakage, one-hot encoded and standardised the features, and coded forward propagation and backpropagation by hand. After tuning the learning rate and epochs, the model reached 86.1% test accuracy, beating the 85% target. It also takes new customer details from the command line and returns a churn probability.</p>
+          <ul><li><b>Role:</b> Group Member</li><li><b>Tools:</b> Python, NumPy, pandas, scikit-learn, Matplotlib</li><li><b>Course:</b> BCS2313 Artificial Intelligence Techniques</li></ul>
+        </div>
+      </article>
+
+      <article class="proj reveal" data-cat="ux">
+        <div class="shots">
+          <img src="rebulat-1.webp" alt="ReBulat main page with points, recyclable categories and news" loading="lazy">
+          <img src="rebulat-2.webp" alt="ReBulat reward catalogue screens" loading="lazy">
+          <img src="rebulat-3.webp" alt="ReBulat voucher redemption and recycling history screens" loading="lazy">
+        </div>
+        <div>
+          <span class="tag">Human-Computer Interaction · Mobile UX</span>
+          <h3>ReBulat: Smart Recycling Reward App</h3>
+          <p>A mobile app concept paired with a smart recycling bin. Users earn points for each item they recycle and redeem them for convenience-store, retail and eco-product vouchers.</p>
+          <p>Designed with a user-centred process: interviews, a 35-person survey, personas, scenarios, hierarchical task analysis and a review of the existing Recircle app. The prototype adds features users asked for, such as a 6-digit backup code for when they forget their phone, regenerating QR codes to stop fraud, and reminders. It was evaluated against Nielsen's 10 heuristics.</p>
+          <ul><li><b>Role:</b> Group Member</li><li><b>Methods:</b> Interviews, survey, personas, HTA, heuristic evaluation</li><li><b>Course:</b> BCM2173 Human-Computer Interaction</li></ul>
         </div>
       </article>
 
